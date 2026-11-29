@@ -280,17 +280,17 @@ IDEs
 
 ## 📬 Contacto
 
-<a href="https://github.com/JoaquinDecroly">
-<img src="https://img.shields.io/badge/GitHub-JoaquinDecroly-181717?style=for-the-badge&logo=github"/>
+<a href="https://www.instagram.com/jooacotto05/">
+  <img src="https://img.shields.io/badge/Instagram-@jooacotto05-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
- 
+<br>
 
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<br><br>
+<br>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3500&pause=1200&color=64748B&center=true&vCenter=true&width=700&height=30&lines=%3E+Code.+Learn.+Build.+Repeat.;%3E+Siempre+hay+algo+nuevo+que+construir." alt="Footer animation"/>
 
