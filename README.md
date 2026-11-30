@@ -154,9 +154,9 @@ IDEs
 
 <!-- AUTO-STACK:START -->
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,html,ts,css,js,php&perline=8" alt="Iconos de lenguajes detectados"/>
+<img src="https://skillicons.dev/icons?i=java,html,css,ts,js,php&perline=8" alt="Iconos de lenguajes detectados"/>
 </p>
-<p align="center"><strong>Lenguajes detectados:</strong><br>Java · HTML · TypeScript · CSS · JavaScript · PHP</p>
+<p align="center"><strong>Lenguajes detectados:</strong><br>Java · HTML · CSS · TypeScript · JavaScript · PHP</p>
 <!-- AUTO-STACK:END -->
 
 </div>
@@ -200,23 +200,23 @@ IDEs
 
 <!-- AUTO-PROJECTS:START -->
 <div align="center">
-  <a href="https://github.com/JoaquinDecroly/Daw2Decroly2027">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=Daw2Decroly2027&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="Daw2Decroly2027"/>
-  </a>
-  <br>
-  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
-  <br>
-  <sub>Último push: hace 5 min</sub>
-</div>
-
-<div align="center">
   <a href="https://github.com/JoaquinDecroly/bibliotecaDecroly">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=bibliotecaDecroly&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="bibliotecaDecroly"/>
   </a>
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 5 días</sub>
+  <sub>Último push: hace 55 min</sub>
+</div>
+
+<div align="center">
+  <a href="https://github.com/JoaquinDecroly/Daw2Decroly2027">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=Daw2Decroly2027&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="Daw2Decroly2027"/>
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
+  <br>
+  <sub>Último push: hace 3 h</sub>
 </div>
 
 <div align="center">
@@ -226,7 +226,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 5 min</sub>
+  <sub>Último push: hace 3 h</sub>
 </div>
 
 <div align="center">
@@ -236,7 +236,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 6 h</sub>
+  <sub>Último push: hace 10 h</sub>
 </div>
 <!-- AUTO-PROJECTS:END -->
 
