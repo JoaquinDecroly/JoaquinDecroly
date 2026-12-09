@@ -226,7 +226,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: ahora mismo</sub>
+  <sub>Último push: hace 1 h</sub>
 </div>
 
 <div align="center">
