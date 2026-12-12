@@ -286,8 +286,8 @@ IDEs
 
 <br>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/joaquin-ottonello-755768430">
+  <img src="https://img.shields.io/badge/LinkedIn-Joaqu%C3%ADn%20Ottonello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br>
