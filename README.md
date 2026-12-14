@@ -200,33 +200,23 @@ IDEs
 
 <!-- AUTO-PROJECTS:START -->
 <div align="center">
-  <a href="https://github.com/JoaquinDecroly/Daw2Decroly2027">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=Daw2Decroly2027&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="Daw2Decroly2027"/>
-  </a>
-  <br>
-  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
-  <br>
-  <sub>Último push: hace 18 min</sub>
-</div>
-
-<div align="center">
   <a href="https://github.com/JoaquinDecroly/bibliotecaDecroly">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=bibliotecaDecroly&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="bibliotecaDecroly"/>
   </a>
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 1 día</sub>
+  <sub>Último push: hace 2 min</sub>
 </div>
 
 <div align="center">
-  <a href="https://github.com/JoaquinDecroly/cliente-mysql-api">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=cliente-mysql-api&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="cliente-mysql-api"/>
+  <a href="https://github.com/JoaquinDecroly/Daw2Decroly2027">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=Daw2Decroly2027&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="Daw2Decroly2027"/>
   </a>
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 44 min</sub>
+  <sub>Último push: hace 2 h</sub>
 </div>
 
 <div align="center">
@@ -236,7 +226,17 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 2 días</sub>
+  <sub>Último push: hace 2 h</sub>
+</div>
+
+<div align="center">
+  <a href="https://github.com/JoaquinDecroly/cliente-mysql-api">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=cliente-mysql-api&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="cliente-mysql-api"/>
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
+  <br>
+  <sub>Último push: hace 3 h</sub>
 </div>
 <!-- AUTO-PROJECTS:END -->
 
@@ -268,7 +268,7 @@ IDEs
 
 <!-- AUTO-ENV:START -->
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,maven,nodejs,java,spring,sqlite,bootstrap,githubactions&perline=8" alt="Entorno de desarrollo"/>
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,maven,gradle,nodejs,java,spring,sqlite,bootstrap,githubactions&perline=8" alt="Entorno de desarrollo"/>
 </p>
 <!-- AUTO-ENV:END -->
 
