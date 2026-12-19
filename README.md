@@ -206,7 +206,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 23 h</sub>
+  <sub>Último push: hace 2 h</sub>
 </div>
 
 <div align="center">
@@ -220,6 +220,16 @@ IDEs
 </div>
 
 <div align="center">
+  <a href="https://github.com/JoaquinDecroly/cliente-mysql-api">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=cliente-mysql-api&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="cliente-mysql-api"/>
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
+  <br>
+  <sub>Último push: hace 2 h</sub>
+</div>
+
+<div align="center">
   <a href="https://github.com/JoaquinDecroly/DWEC_26_27">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=DWEC_26_27&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="DWEC_26_27"/>
   </a>
@@ -227,16 +237,6 @@ IDEs
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
   <sub>Último push: hace 4 días</sub>
-</div>
-
-<div align="center">
-  <a href="https://github.com/JoaquinDecroly/tienda">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=JoaquinDecroly&repo=tienda&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1&icon_color=60A5FA" alt="tienda"/>
-  </a>
-  <br>
-  <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
-  <br>
-  <sub>Último push: hace 2 días</sub>
 </div>
 <!-- AUTO-PROJECTS:END -->
 
