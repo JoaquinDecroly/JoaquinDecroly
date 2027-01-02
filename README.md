@@ -206,7 +206,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/ACTUALIZADO-16A34A?style=flat-square&logo=github&logoColor=white" alt="ACTUALIZADO"/>
   <br>
-  <sub>Último push: hace 21 h</sub>
+  <sub>Último push: hace 1 día</sub>
 </div>
 
 <div align="center">
@@ -236,7 +236,7 @@ IDEs
   <br>
   <img src="https://img.shields.io/badge/SIN%20CAMBIOS%20RECIENTES-475569?style=flat-square&logo=github&logoColor=white" alt="SIN CAMBIOS RECIENTES"/>
   <br>
-  <sub>Último push: hace 18 días</sub>
+  <sub>Último push: hace 19 días</sub>
 </div>
 <!-- AUTO-PROJECTS:END -->
 
